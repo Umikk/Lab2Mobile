@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="art1_title">Residential complex: Blackberry</string>
+    <string name="art2_title">Residential complex: Scandinavia</string>
+    <string name="art3_title">Residential complex: Ocean City</string>
+
+    <string name="art1_year">2023</string>
+    <string name="art2_year">2022</string>
+    <string name="art3_year">2027</string>
+
+    <!-- ВАЖНО -->
+    <string name="year_format">Year of construction: %1$s</string>
+
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+</resources>
+

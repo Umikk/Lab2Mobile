@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="art1_title">Жилой комплекс: Ежевика</string>
+    <string name="art2_title">Жилой комплекс: Скандинавия</string>
+    <string name="art3_title">Жилой комплекс: Океан Сити</string>
+
+    <string name="art1_year">2023</string>
+    <string name="art2_year">2022</string>
+    <string name="art3_year">2027</string>
+
+    <!-- ТОТ ЖЕ КЛЮЧ -->
+    <string name="year_format">Год постройки: %1$s</string>
+
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+</resources>
+
+
